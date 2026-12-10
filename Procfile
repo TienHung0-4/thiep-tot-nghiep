@@ -1,0 +1,1 @@
+web: gunicorn --reload --workers 1 appthi:app
